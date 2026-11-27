@@ -1,0 +1,22 @@
+[
+  {
+    "id": "hospital",
+    "title": "Hospital Management",
+    "category": "Desktop Application",
+    "technologies": [
+      "Java",
+      "Java Swing"
+    ],
+    "description": "A hospital management application developed as a desktop project using Java and Swing."
+  },
+  {
+    "id": "universe",
+    "title": "AR-VR Universe Exploration \u2014 Kinetic Impact Trajectory Sandbox",
+    "category": "Interactive Web Project",
+    "technologies": [
+      "JavaScript",
+      "HTML"
+    ],
+    "description": "A project related to universe exploration and kinetic impact trajectory sandboxing."
+  }
+]
